@@ -7,9 +7,10 @@ const files = [
   "index.html",
   "Lumi Colouring book.html",
   "Lumi Preview.html",
+  "Gingerbread Colouring book.html",
   "contact-form-handler.js",
 ];
-const directories = ["assets", "lumi-preview", "lumi-preview-banner"];
+const directories = ["assets", "lumi-preview", "lumi-preview-banner", "second-book-preview"];
 
 fs.rmSync(output, { recursive: true, force: true });
 fs.mkdirSync(output, { recursive: true });
