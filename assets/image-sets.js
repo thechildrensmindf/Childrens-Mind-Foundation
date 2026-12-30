@@ -92,6 +92,106 @@ window.CMF_IMAGE_SETS = {
     {
       src: 'assets/carousel/image-20260818-111347-08.jpg',
       alt: 'Hiking group crossing a rocky mountain path'
+    },
+    {
+      src: 'assets/carousel/image-run-b.jpg',
+      alt: 'Lumi mascot and a runner on the seafront promenade'
+    },
+    {
+      src: 'assets/carousel/image-run-b-02.jpg',
+      alt: "Two runners in Children's Mind Foundation shirts at a race start"
+    },
+    {
+      src: 'assets/carousel/image-run-b-04.jpg',
+      alt: 'Adult and child showing race medals in front of a Ferris wheel at night'
+    },
+    {
+      src: 'assets/carousel/image-run-b-05.jpg',
+      alt: 'Two runners with three children in front of a Ferris wheel'
+    },
+    {
+      src: 'assets/carousel/image-run-b-06.jpg',
+      alt: "Runner wearing a Children's Mind Foundation shirt and medal after a race"
+    },
+    {
+      src: 'assets/carousel/image-run-b-07.jpg',
+      alt: 'Two runners with medals standing on grass after a race'
+    },
+    {
+      src: 'assets/carousel/image-run-b-08.jpg',
+      alt: 'Lumi mascot kneeling with two children in race shirts beside a Ferris wheel'
+    },
+    {
+      src: 'assets/carousel/image-run-b-09.jpg',
+      alt: 'Lumi mascot with three supporters holding thank-you posters by the sea'
+    },
+    {
+      src: 'assets/carousel/image-run-b-10.jpg',
+      alt: "Child cutting a Children's Mind Foundation cake with volunteers"
+    },
+    {
+      src: 'assets/carousel/image-run-b-11.jpg',
+      alt: "Child blowing out candles on a Children's Mind Foundation cake"
+    },
+    {
+      src: 'assets/carousel/image-york-m.jpg',
+      alt: 'Lumi mascot standing beside a 40 km race marker'
+    },
+    {
+      src: 'assets/carousel/image-york-m-01.jpg',
+      alt: 'Close-up of Lumi mascot beside a welcome to York sign'
+    },
+    {
+      src: 'assets/carousel/image-york-m-05.jpg',
+      alt: 'Runner taking a selfie with the Lumi mascot'
+    },
+    {
+      src: 'assets/carousel/image-york-m-07.jpg',
+      alt: 'Lumi mascot kneeling to greet a dog on a country road'
+    },
+    {
+      src: 'assets/carousel/image-york-m-09.jpg',
+      alt: 'Two runners and Lumi mascot posing on a wooded path'
+    },
+    {
+      src: 'assets/carousel/image-xmas.jpg',
+      alt: 'Volunteers baking gingerbread in a kitchen'
+    },
+    {
+      src: 'assets/carousel/image-xmas-02.jpg',
+      alt: 'Gingerbread biscuit with a QR code resting on Lumi mascot'
+    },
+    {
+      src: 'assets/carousel/image-xmas-03.jpg',
+      alt: 'Volunteer with Lumi mascot holding a thank-you poster beside a Christmas tree'
+    },
+    {
+      src: 'assets/carousel/image-xmas-03-school.jpg',
+      alt: 'Lumi mascot and a volunteer holding a gingerbread baking sack beside a Christmas tree'
+    },
+    {
+      src: 'assets/carousel/image-xmas-06.jpg',
+      alt: 'Lumi mascot reading a book beside a lit Christmas tree'
+    },
+    {
+      src: 'assets/carousel/image-xmas-10.jpg',
+      alt: 'Two volunteers baking gingerbread in a kitchen'
+    },
+    {
+      src: 'assets/carousel/image-xmas-11.jpg',
+      alt: 'Rows of wrapped gingerbread biscuits with QR codes'
+    },
+    {
+      src: 'assets/carousel/image-xmas-12.jpg',
+      alt: 'Hand holding a wrapped gingerbread biscuit in front of a Christmas tree'
+    },
+    {
+      src: 'assets/carousel/image-xmas-13.jpg',
+      alt: 'Staff member holding a wrapped gingerbread biscuit at a reception desk'
+    },
+    {
+      src: 'assets/carousel/image-xmas-14.jpg',
+      alt: 'Hand holding a wrapped gingerbread biscuit in front of a Merry Christmas sign'
     }
   ],
   storyOfLumi: [
