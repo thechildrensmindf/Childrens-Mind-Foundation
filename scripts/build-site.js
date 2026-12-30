@@ -10,7 +10,7 @@ const files = [
   "Gingerbread Colouring book.html",
   "contact-form-handler.js",
 ];
-const directories = ["assets", "lumi-preview", "lumi-preview-banner", "second-book-preview"];
+const directories = ["assets", "lumi-preview", "lumi-preview-banner", "second-book-preview", "second-book-preview-banner"];
 
 fs.rmSync(output, { recursive: true, force: true });
 fs.mkdirSync(output, { recursive: true });
@@ -24,5 +24,16 @@ for (const directory of directories) {
     recursive: true,
   });
 }
+
+fs.rmSync(path.join(output, "assets", "carousel", "Photos for Webiste Update"), {
+  recursive: true,
+  force: true,
+});
+
+fs.mkdirSync(path.join(output, "uploads"), { recursive: true });
+fs.copyFileSync(
+  path.join(root, "uploads", "Lumi.png"),
+  path.join(output, "uploads", "Lumi.png"),
+);
 
 console.log(`Cloudflare site built in ${path.relative(root, output)}/`);
